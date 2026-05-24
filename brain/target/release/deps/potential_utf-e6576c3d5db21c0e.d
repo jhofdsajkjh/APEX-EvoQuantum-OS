@@ -1,0 +1,9 @@
+C:\Users\Administrator\hermes-evolution\brain\target\release\deps\potential_utf-e6576c3d5db21c0e.d: C:\Windows\system32\config\systemprofile\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\potential_utf-0.1.5\src\lib.rs C:\Windows\system32\config\systemprofile\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\potential_utf-0.1.5\src\uchar.rs C:\Windows\system32\config\systemprofile\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\potential_utf-0.1.5\src\ustr.rs
+
+C:\Users\Administrator\hermes-evolution\brain\target\release\deps\libpotential_utf-e6576c3d5db21c0e.rlib: C:\Windows\system32\config\systemprofile\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\potential_utf-0.1.5\src\lib.rs C:\Windows\system32\config\systemprofile\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\potential_utf-0.1.5\src\uchar.rs C:\Windows\system32\config\systemprofile\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\potential_utf-0.1.5\src\ustr.rs
+
+C:\Users\Administrator\hermes-evolution\brain\target\release\deps\libpotential_utf-e6576c3d5db21c0e.rmeta: C:\Windows\system32\config\systemprofile\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\potential_utf-0.1.5\src\lib.rs C:\Windows\system32\config\systemprofile\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\potential_utf-0.1.5\src\uchar.rs C:\Windows\system32\config\systemprofile\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\potential_utf-0.1.5\src\ustr.rs
+
+C:\Windows\system32\config\systemprofile\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\potential_utf-0.1.5\src\lib.rs:
+C:\Windows\system32\config\systemprofile\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\potential_utf-0.1.5\src\uchar.rs:
+C:\Windows\system32\config\systemprofile\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\potential_utf-0.1.5\src\ustr.rs:
